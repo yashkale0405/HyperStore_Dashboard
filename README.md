@@ -1,6 +1,6 @@
 # HyperStore_Dashboard
 End-to-end Power BI analytics project using the HyperStore dataset. Includes data cleaning and 3 interactive dashboards: Sales Overview, Category &amp; Sub-Category Analysis, and Regional &amp; Country Performance.
-1. Project Objective
+# 1. Project Objective
 The objective of this project is to analyze product sales, costs, revenue, and profitability across different countries, regions, product categories, and customer segments. Using Power BI, the data will be visualized through interactive dashboards to identify top-performing products, compare regional performance, evaluate delivery timelines, and identify products generating low or negative profit. The analysis will help understand sales performance, cost distribution, and business profitability.
 
 # 2. Data Description
